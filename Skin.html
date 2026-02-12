@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GlowCare Skin Hospital</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f0f8ff;
+            color: #1e3a5f;
+        }
+
+        header {
+            background: linear-gradient(135deg, #cce7ff, #99ccff);
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: #003366;
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #003366;
+            margin: 0 15px;
+            font-weight: 600;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .hero img {
+            width: 80%;
+            max-width: 700px;
+            border-radius: 20px;
+            margin-top: 20px;
+        }
+
+        section {
+            margin-top: 40px;
+        }
+
+        section h2 {
+            text-align: center;
+            color: #003366;
+            margin-bottom: 20px;
+        }
+
+        .horizontal-scroll {
+            display: flex;
+            gap: 25px;
+            overflow-x: auto;
+            padding: 20px 40px;
+        }
+
+        .card {
+            min-width: 280px;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 102, 204, 0.1);
+            transition: transform 0.3s ease;
+            flex-shrink: 0;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 15px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            color: #0066cc;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #cce7ff;
+            border-top-left-radius: 30px;
+            border-top-right-radius: 30px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>GlowCare Skin Hospital</h1>
+    <p>Your Trusted Dermatology & Advanced Skin Care Center</p>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Healthy Skin Starts Here</h2>
+        <p>Advanced Dermatology Treatments with Personalized Care</p>
+        <img src="images/hospital-front.jpg" alt="GlowCare Skin Hospital Building">
+    </section>
+
+    <!-- Products Section -->
+    <section>
+        <h2>Our Skincare Products</h2>
+        <div class="horizontal-scroll">
+
+            <div class="card">
+                <img src="images/cleanser.jpg" alt="Hydrating Cleanser">
+                <h3>Gentle Hydrating Cleanser</h3>
+                <p>Removes dirt without stripping moisture.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/vitamin-c-serum.jpg" alt="Vitamin C Serum">
+                <h3>Vitamin C Brightening Serum</h3>
+                <p>Boosts glow and reduces pigmentation.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/sunscreen.jpg" alt="SPF 50 Sunscreen">
+                <h3>SPF 50 Sunscreen Gel</h3>
+                <p>Protects against harmful UV rays.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/niacinamide.jpg" alt="Niacinamide Serum">
+                <h3>Niacinamide Oil Control Serum</h3>
+                <p>Controls oil and minimizes pores.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/moisturizer.jpg" alt="Moisturizer">
+                <h3>Hyaluronic Acid Moisturizer</h3>
+                <p>Deep hydration and skin plumping.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section>
+        <h2>Our Services</h2>
+        <div class="horizontal-scroll">
+
+            <div class="card">
+                <img src="images/acne-treatment.jpg" alt="Acne Treatment">
+                <h3>Acne Treatment</h3>
+                <p>Chemical peels & laser therapy.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/anti-aging.jpg" alt="Anti Aging Treatment">
+                <h3>Anti-Aging</h3>
+                <p>Botox, fillers & PRP therapy.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/pigmentation.jpg" alt="Pigmentation Treatment">
+                <h3>Pigmentation Care</h3>
+                <p>Melasma & dark spot treatments.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/laser-hair.jpg" alt="Laser Hair Reduction">
+                <h3>Laser Hair Reduction</h3>
+                <p>Safe permanent hair reduction.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/hair-loss.jpg" alt="Hair Loss Treatment">
+                <h3>Hair Loss Treatment</h3>
+                <p>Advanced PRP solutions.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Hospital Information -->
+    <section>
+        <h2>Hospital Information</h2>
+        <div class="horizontal-scroll">
+
+            <div class="card">
+                <h3>Timings</h3>
+                <p>Mon – Sat: 9:00 AM – 7:00 PM</p>
+                <p>Sunday: 10:00 AM – 2:00 PM</p>
+            </div>
+
+            <div class="card">
+                <h3>Contact</h3>
+                <p>Dr. Ananya Rao</p>
+                <p>📞 +91 98765 43210</p>
+                <p>☎ 080-4567 8901</p>
+                <p>📧 contact@glowcarehospital.com</p>
+            </div>
+
+            <div class="card">
+                <h3>Address</h3>
+                <p>2nd Floor, BlueWave Medical Center</p>
+                <p>MG Road, Bangalore, India</p>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    © 2026 GlowCare Skin Hospital | Light Blue Aesthetic Theme
+</footer>
+
+</body>
+</html>
